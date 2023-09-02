@@ -9,14 +9,14 @@ Teknis
 - Konfigurasi Environtment ✔
 - Membuat Repository di GitHub untuk Project ✔
 - Membuat project Android ✔
-- Membuat project Native API untuk API
-- Menginstallkan Web Server
-- Membuat Database untuk Manajemen keuangan App
-- Menginstallkan MySQL Editor (TablePlus)
-- Menghubungkan TablePlus dengan database Server MySQL Komputer
+- Membuat project Native API untuk API ✔
+- Menginstallkan Web Server ✔
+- Membuat Database untuk Manajemen keuangan App ✔
+- Menginstallkan MySQL Editor (TablePlus) ✔
+- Menghubungkan TablePlus dengan database Server MySQL Komputer ✔
 
 Bonus
-- Mengubah root directory web server pada XAMPP Control Panel
+- Mengubah root directory web server pada XAMPP Control Panel ✔
 - Konfigurasi Project dengan Git serta Push Project Android dan Native API ke Repository
 
 ## Sprint #2: Mendesign Aplikasi Tahap #1
