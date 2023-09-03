@@ -21,13 +21,13 @@ Bonus
 
 ## Sprint #2: Mendesign Aplikasi Tahap #1
 
-👉 &nbsp; <a href="https://www.figma.com/file/FcDwzNhqz7efZLxj8Dmp5L/uangaing?type=design&node-id=0%3A1&mode=design&t=QNv8HUfM7XINg7qp-1">Design Wireframe Aplikasi</a>
+👉 &nbsp; <a href="https://www.figma.com/file/FcDwzNhqz7efZLxj8Dmp5L/uangaing?type=design&node-id=0%3A1&mode=design&t=QNv8HUfM7XINg7qp-1">Design Wireframe Aplikasi</a> ✔
 
 ## Sprint #3: Integrasi Design ke dalam Aplikasi, Autentikasi User
 
 Layouting Halaman Login
 
-- Membuat Inputan Username & Password
+- Membuat Inputan Username & Password ✔
 - Memberikan Validasi Inputan jika Kosong
 - Tambah Button untuk Aksi
 
