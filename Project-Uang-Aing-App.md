@@ -28,8 +28,8 @@ Bonus
 Layouting Halaman Login
 
 - Membuat Inputan Username & Password ✔
-- Memberikan Validasi Inputan jika Kosong
-- Tambah Button untuk Aksi
+- Memberikan Validasi Inputan jika Kosong ✔
+- Tambah Button untuk Aksi ✔
 
 Buat API untuk otentikasi User
 
