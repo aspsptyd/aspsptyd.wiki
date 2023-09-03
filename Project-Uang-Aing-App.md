@@ -31,6 +31,12 @@ Layouting Halaman Login
 - Memberikan Validasi Inputan jika Kosong
 - Tambah Button untuk Aksi
 
+Buat API untuk otentikasi User
+
+- Buat File Konfigurasi Koneksi ke Database
+- Buat API untuk Login, akses Username & Beserta Password
+- Buat API untuk Register new User
+
 Layouting Halaman dashboard Bag. #1
 
 - Layouting bagian Profile
