@@ -17,7 +17,7 @@ Teknis
 
 Bonus
 - Mengubah root directory web server pada XAMPP Control Panel ✔
-- Konfigurasi Project dengan Git serta Push Project Android dan Native API ke Repository
+- Konfigurasi Project dengan Git serta Push Project Android dan Native API ke Repository ✔
 
 ## Sprint #2: Mendesign Aplikasi Tahap #1
 
