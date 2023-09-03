@@ -23,7 +23,7 @@ Bonus
 
 👉 &nbsp; <a href="https://www.figma.com/file/FcDwzNhqz7efZLxj8Dmp5L/uangaing?type=design&node-id=0%3A1&mode=design&t=QNv8HUfM7XINg7qp-1">Design Wireframe Aplikasi</a>
 
-## Sprint #3: Integrasi Design ke dalam Aplikasi
+## Sprint #3: Integrasi Design ke dalam Aplikasi, Autentikasi User
 
 Layouting Halaman Login
 
@@ -36,6 +36,8 @@ Buat API untuk otentikasi User
 - Buat File Konfigurasi Koneksi ke Database
 - Buat API untuk Login, akses Username & Beserta Password
 - Buat API untuk Register new User
+
+## Sprint #4: Integrasi Design ke dalam Aplikasi, Halaman Dashboard
 
 Layouting Halaman dashboard Bag. #1
 
