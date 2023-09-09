@@ -33,8 +33,8 @@ Layouting Halaman Login
 
 Buat API untuk otentikasi User
 
-- Buat File Konfigurasi Koneksi ke Database
-- Buat API untuk Login, akses Username & Beserta Password
+- Buat File Konfigurasi Koneksi ke Database ✔
+- Buat API untuk Login, akses Username & Beserta Password ✔
 - Buat API untuk Register new User
 
 ## Sprint #4: Integrasi Design ke dalam Aplikasi, Halaman Dashboard
