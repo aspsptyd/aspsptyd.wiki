@@ -35,11 +35,11 @@ Buat API untuk otentikasi User
 
 - Buat File Konfigurasi Koneksi ke Database ✔
 - Buat API untuk Login, akses Username & Beserta Password ✔
-- Buat API untuk Register new User
+- Buat API untuk Register new User ✔
 
 Bonus
 
-- Install Postman & Membuat Collcetion untuk API Test Environment projek Uang Kita
+- Install Postman & Membuat Collcetion untuk API Test Environment projek Uang Kita ✔
 
 ## Sprint #4: Integrasi Design ke dalam Aplikasi, Halaman Dashboard
 
