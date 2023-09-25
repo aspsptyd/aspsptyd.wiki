@@ -40,6 +40,10 @@ Buat API untuk otentikasi User
 Bonus
 
 - Install Postman & Membuat Collcetion untuk API Test Environment projek Uang Kita ✔
+- Integrasi API Login ✔
+- Mengimplementasikan Broadcast & Storage Local (Shared Preferences dan TinyDB)
+- Redirect After Login ke Halaman Homepage
+- Integrasi API Register
 
 ## Sprint #4: Integrasi Design ke dalam Aplikasi, Halaman Dashboard
 
