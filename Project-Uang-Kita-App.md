@@ -43,8 +43,8 @@ Bonus
 - Integrasi API Login ✔
 - Mengimplementasikan Broadcast & Storage Local (Shared Preferences dan TinyDB) ✔
 - Redirect After Login ke Halaman Homepage ✔
-- Menyimpan sesi User Login
-- Integrasi API Register
+- Menyimpan sesi User Login ✔
+- Integrasi API Register ✔
 
 ## Sprint #4: Integrasi Design ke dalam Aplikasi, Halaman Dashboard
 
